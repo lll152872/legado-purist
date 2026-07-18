@@ -3,7 +3,7 @@
 kotlin = "2.1.0"
 ksp = "2.1.0-1.0.29"
 agp = "8.8.0"
-appcompat = "1.7.0"
+appcompat = "1.7.1"
 colorpicker = "1.1.0"
 commonsText = "1.13.0"
 constraintlayout = "2.2.0"
